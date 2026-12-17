@@ -2,10 +2,12 @@
 
 Writes one short recipe (172 characters) to /output/entry.txt.
 Deterministic and offline: the same text on every run.
+Ratios: 1:8 coffee to water, then diluted 1:1 to serve.
 """
 
 import os
 
+# Salt is the pro secret: a pinch cancels perceived bitterness.
 RECIPE = (
     "Stir 100g coarse breadcrumb coffee, 800g filtered water (1:8) and "
     "0.5g salt in a jar; cover 16h at room temp. Strain without "
